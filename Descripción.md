@@ -22,3 +22,7 @@ El video de presentación del proyecto se deberá aprovechar para incluir por lo
 1. Presentación del grupo de trabajo.
 1. Exposición de la funcionalidad desarrollada durante la iteración.
 1. Presentación de las conclusiones de la actividad (tanto de la parte "técnica" como del proceso, teniendo en cuenta que deben tratar de seguir el proceso que plantearon en la primera entrega, así como lo identificado en la retrospectiva).
+
+## Observaciones
+* Para la evaluación del proyecto se tendrán en cuenta las decisiones de diseño e implementación que tome el grupo con respecto a la usabilidad del sistema, validaciones, calidad del código, entre otros.
+* Ante cualquier duda contactar al product owner (sus queridos profesores).
