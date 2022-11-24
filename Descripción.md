@@ -15,3 +15,10 @@ Finalmente, los usuarios podrán consultar el listado ordenado de estados asigna
 1. Documento diligenciado con la plantilla que ustedes presentaron en la primera entrega (los requisitos o los resultados de las pruebas).
 1. Un documento (retrospectiva) que incluya: un breve análisis de cómo les fue en el proyecto, indicando los aspectos positivos y los aspectos por mejorar del proceso, junto con alguna propuesta de mejora para un futuro proyecto.
 1. Enlace del video en Youtube con la presentación del proyecto.
+
+## Acerca del video de presentación
+El video de presentación del proyecto se deberá aprovechar para incluir por lo menos los siguientes elementos.
+
+1. Presentación del grupo de trabajo.
+1. Exposición de la funcionalidad desarrollada durante la iteración.
+1. Presentación de las conclusiones de la actividad (tanto de la parte "técnica" como del proceso, teniendo en cuenta que deben tratar de seguir el proceso que plantearon en la primera entrega, así como lo identificado en la retrospectiva).
