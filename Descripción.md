@@ -6,3 +6,12 @@ A través del bot, los usuarios podrán ingresar la información del paquete que
 Los administradores podrán listar los paquetes que aún no han sido entregados y agregarles nuevos estados, los cuales incluyen una fecha/hora y un tipo: pendiente de recepción (cuando aún no cuenta con un estado asignado), recogido, en camino, en ciudad de destino y entregado. Los administradores también estarán facultados para remover estados previamente asignados a un paquete cuando se detecta un error.
 
 Finalmente, los usuarios podrán consultar el listado ordenado de estados asignados a cualquiera de los paquetes que se han enviado a través de la empresa.
+
+# Entregables
+1. Enlace al tablero Kanban del proyecto (en GitHub). El tablero tendrá tres columnas: To Do - In Progress - Done. Las tareas se deben convertir a issues para que se puedan asignar los responsables.  Se debe tener en cuenta que las tareas que se vayan a desarrollar deberán estar acordes con las planteadas en la primera entrega.  Para las que correspondan al desarrollo de la lógica, se deben adicionar los criterios de aceptación (reglas del negocio) como lista de chequeo.
+1. Pantallazos que muestren los cambios en el tablero (mínimo tres momentos: tablero inicial, primera reunión de seguimiento y segunda reunión de seguimiento).
+1. Enlace al repositorio en GitHub con el código fuente del proyecto, con evidencia de los commits hechos por TODOS los participantes del grupo.  
+1. Documento que incluya la evidencia de pruebas unitarias realizadas (mínimo dos casos de prueba, basados en mínimo dos métodos o funciones de lógica). Mostrar el código de las pruebas, pantallazos del resultado y la cobertura.
+1. Documento diligenciado con la plantilla que ustedes presentaron en la primera entrega (los requisitos o los resultados de las pruebas).
+1. Un documento (retrospectiva) que incluya: un breve análisis de cómo les fue en el proyecto, indicando los aspectos positivos y los aspectos por mejorar del proceso, junto con alguna propuesta de mejora para un futuro proyecto.
+1. Enlace del video en Youtube con la presentación del proyecto.
